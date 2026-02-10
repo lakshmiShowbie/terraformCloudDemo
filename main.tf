@@ -4,6 +4,6 @@ terraform {
 
 resource "null_resource" "demo" {
     triggers = {
-    timestamp = timestamp()  # Changes every run
+    timestamp = timestamp()  # test
   }
 }
