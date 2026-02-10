@@ -4,6 +4,6 @@ terraform {
 
 resource "null_resource" "demo" {
     triggers = {
-    timestamp = timestamp()  # test
+    timestamp = timestamp()  # test new PR
   }
 }
